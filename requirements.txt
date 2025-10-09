@@ -1,0 +1,10 @@
+python-dotenv
+streamlit
+langchain>=0.2.14
+langchain-community>=0.2.12
+langchain-openai>=0.1.21
+langchain-pinecone>=0.1.1
+pinecone-client>=5.0.1
+pinecone
+cryptography>=3.1
+pypdf
