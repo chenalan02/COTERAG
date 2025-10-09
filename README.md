@@ -1,15 +1,9 @@
-# 📄 RAG Starter (LangChain + Pinecone + Streamlit)
-
-A clean starter kit that ingests your PDFs, indexes them in **Pinecone** using **LangChain**, and lets you ask questions in a **Streamlit** UI.
-
-## 🔧 What’s inside
-
 - **LangChain**: loaders, splitters, embeddings, retriever, RetrievalQA chain
 - **Pinecone** : managed vector database
 - **OpenAI**: embeddings + chat model
 - **Streamlit**: simple local UI (ingest + ask)
 
-## 🚀 Quickstart
+## Quickstart
 
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
